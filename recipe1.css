@@ -1,0 +1,20 @@
+body {
+    background-color: #F4E1C1; /* Soft golden beige to represent the richness of garlic butter */
+}
+
+h2 {
+    color: #5B3923; /* Deep brownish color to enhance the hearty feel */
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+img {
+    border: 4px solid #F2D49B;
+    border-radius: 12px;
+    float: right;
+}
+
+ul, ol {
+    max-width: 700px;
+    margin: 0 auto;
+}

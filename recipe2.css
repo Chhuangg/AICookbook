@@ -1,0 +1,21 @@
+body {
+    background-color: #D0F4E6; /* Fresh minty green to give a citrusy and clean feel */
+}
+
+h2 {
+    color: #3B7F72; /* Deep green for a fresh, healthy vibe */
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+img {
+    border: 4px solid #A1D0C6;
+    border-radius: 12px;
+    float: right;
+}
+
+ul, ol {
+    max-width: 700px;
+    margin: 0 auto;
+}
+

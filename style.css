@@ -1,37 +1,64 @@
+
+/* Global Styles */
 body {
-    background-color: black;
-    color: white;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F0F4F4; /* Light grey background for freshness */
+    color: #333;
 }
 
-#introduction{
+header {
+    background-color: #4F9D99; /* Calm greenish-blue for a healthy vibe */
+    color: #fff;
+    padding: 20px 0;
     text-align: center;
 }
 
-.recipeLinks {
-    display: flex;       
-    gap: 260px;         
-    justify-content: center;
-    margin-top: 30px;
-    font-size: 45px;
-}
- 
-.recipeImg {
-    display: flex;          
-    gap: 170px;             
-    flex-wrap: wrap;         
-    justify-content: center;  
-    margin-top: 13px;
-     
-    
+a {
+    color: #4F9D99;
+    text-decoration: none;
+    font-weight: bold;
 }
 
+a:hover {
+    text-decoration: underline;
+}
+
+.Introduction a{
+    font-size: 23px;
+    margin-right: 95px;
+    margin-left: 95px;
+}
+
+footer {
+    margin-top: 30px;
+    background-color: #FFD166; /* Soft yellow for energy */
+    padding: 10px;
+    text-align: center;
+    color: #333;
+}
+
+img {
+    border-radius: 12px;
+    max-width: 100%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    margin: auto;
+}
+
+ .Introduction{
+    text-align: center;
+ }
+ 
 .recipeImg img {
     width: 250px;           
     height: 200px;          
     object-fit: cover;       
     border-radius: 8px;      
-    border: 2px solid rgb(255, 255, 255);; 
+    border: 3px solid rgb(158, 255, 149);; 
     border-radius: 10px;
-    padding: 5px;
+    padding: 3px;
+    margin-right: 25px
 }
+ 
+
